@@ -1,0 +1,7 @@
+{
+  "name": "AutoMata AI Suite",
+  "description": "An intelligent business automation suite featuring email reporting, complex data analysis with thinking models, AI image editing, and location intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
